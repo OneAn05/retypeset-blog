@@ -6,7 +6,7 @@ tags:
   - 恋爱笔记
   - 新年快乐
   - 见面
-lang: zh
+lang: zh-tw
 abbrlink: happy-new-year
 ---
 
